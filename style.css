@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #8b857b;
+    color: #FFFFFF;
+    margin: 0 auto;
+    padding: 16px;
+    height: 20vh;
+    max-height: 800px;
+    text-align: center;
+    line-height: 3rem;
+    font-size: 26px;
+    padding-top: 2rem;
+}
+
+main{
+    color: #281d24;
+    line-height: 3rem;
+    font-size: 20px;
+    display: flex;
+    margin-top: 3rem;
+}
+
+img{
+    width: 50%;
+    height: auto;
+}
+ 
+div{
+    margin-top: 3rem;
+}
+
+.artigo-autor{
+    font-weight: bold;
+}
+
+h2{
+    color: rgb(241, 182, 87);
+}
+
+main.segundo{
+     color: #281d24;
+    line-height: 3rem;
+    font-size: 20px;
+    display: flex;
+    margin-top: 10rem;
+}
+
+article{
+    display: flex;
+}
+
+.segundo img{
+    width: 800px;
+    height: auto;
+}
+
+.segundo h2{
+    color: rgb(241, 182, 87);
+}
+
+.segundo p{
+    color: #281d24;
+}
+
+button{
+    background-color: rgba(188, 188, 188, 0.89);
+    border: none;
+    width: 20%;
+    color: #000000;
+    border: solid 1px rgb(90, 85, 87);
+    font-size: 20px;
+    height: 5vh;
+    border-radius: 2rem;
+    word-spacing: 2em;
+}
+
+.botoes{
+    display: flex;         
+    gap: 90px;              
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.botoes-ju{
+    display: flex;         
+    gap: 90px;              
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.botoes-ju button{
+    background-color: rgba(188, 188, 188, 0.89);
+    border: solid 1px rgb(90, 85, 87);
+    color: rgb(0, 0, 0);
+}
+
